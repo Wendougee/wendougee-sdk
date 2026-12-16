@@ -7,10 +7,10 @@
 | 字段 | 值 |
 |---|---|
 | 文档标识 | WENDOUGEE-SCALE-BLE |
-| 规范版本 | 2.1.0 |
+| 规范版本 | 2.2.0 |
 | 状态 | 已发布 |
 | 发布日期 | 2026-12-16 |
-| 取代版本 | 2.0.0 版（2026-12-16） |
+| 取代版本 | 2.1.0 版（2026-12-16） |
 | 适用机型 | DATA-S、LITA、SIGMA |
 | 最低 APP 版本 | 3.3.0+ |
 | 许可 | MIT |
@@ -72,7 +72,7 @@ Copyright © 2026 Wendougee。本规范根据 MIT 许可协议授权。完整许
 
 本协议是由 Wendougee 发布的开放协议。当前支持以下机型；各机型所需的固件版本见下表。
 
-Wendougee 官方 APP MUST 为 3.3.0 或更高版本。官方下载地址：<https://app.wendougee.com/>。
+Wendougee 官方 APP MUST 为 3.3.0 或更高版本。除应用市场提供的最新版本外，还可下载日常 BETA 版本 APP。
 
 | 机型 | 主机固件版本 | 蓝牙固件版本 | 备注 |
 |---|---|---|---|
@@ -82,7 +82,15 @@ Wendougee 官方 APP MUST 为 3.3.0 或更高版本。官方下载地址：<http
 
 **SIGMA BETA 准入。** 请联系管理员并提供设备编号，可在后台开启 SIGMA 的开放协议。
 
-<a href="https://app.wendougee.com/"><img src="./assets/app-download-qr.png" alt="Wendougee APP 下载页面二维码" width="180"></a>
+**应用市场最新版本。** <https://app.wendougee.com/>
+
+<a href="https://app.wendougee.com/"><img src="./assets/app-download-qr.png" alt="Wendougee APP 应用市场最新版本下载二维码" width="180"></a>
+
+**日常 BETA 版本。** <https://dqr.cn/oeSKLn/qyAKX7B>
+
+<a href="https://dqr.cn/oeSKLn/qyAKX7B"><img src="./assets/app-download-beta-qr.png" alt="Wendougee APP 日常 BETA 版本下载二维码" width="180"></a>
+
+日常 BETA 版本更新可能更频繁，稳定性可能低于应用市场最新版本。
 
 ## 2. 低功耗蓝牙接口
 
@@ -451,8 +459,9 @@ FCS 是简单的 XOR 差错检测码（第 3.3 节）。它不能防止恶意修
 | 1.3.1 | 2026-12-16 | 明确 APP 版本要求适用于 Wendougee 官方 APP；增加官方 APP 下载地址和二维码。帧格式与命令语义与 1.3.0 相比未变化。 |
 | 2.0.0 | 2026-12-16 | 将广播名称约定改为 `<产品标识前缀>_<唯一识别码>`，并要求每台设备使用唯一名称。增加官方 Discord 社区及产品标识前缀登记准入流程。帧格式与命令语义与 1.3.1 相比未变化。 |
 | 2.1.0 | 2026-12-16 | 将 SIGMA 的开放协议标记为 BETA，并说明提供设备编号后可由管理员在后台开启。帧格式与命令语义与 2.0.0 相比未变化。 |
+| 2.2.0 | 2026-12-16 | 在应用市场最新版本之外增加日常 BETA 版本 APP，并补充下载地址及二维码。帧格式与命令语义与 2.1.0 相比未变化。 |
 
-本中文译本对应英文版 2.1.0，不改变规范内容。
+本中文译本对应英文版 2.2.0，不改变规范内容。
 
 ## 附录 C. 兼容性说明
 

@@ -8,7 +8,7 @@ Wendougee 产品的官方开放协议文档。本仓库供实现与 Wendougee �
 
 | 协议 | 适用机型 | 传输方式 | 版本 | 状态 | 规范文档 |
 |---|---|---|---|---|---|
-| Wendougee Scale BLE 协议 | DATA-S、LITA、SIGMA | 低功耗蓝牙（GATT） | 2.1.0 | 已发布 | [English（参考版本）](./wendougee-scale.md) · [简体中文](./wendougee-scale.zh-CN.md) |
+| Wendougee Scale BLE 协议 | DATA-S、LITA、SIGMA | 低功耗蓝牙（GATT） | 2.2.0 | 已发布 | [English（参考版本）](./wendougee-scale.md) · [简体中文](./wendougee-scale.zh-CN.md) |
 
 上表是本仓库已发布协议的权威索引。每份协议都有独立的版本化规范文档。后续协议将作为独立文档添加至此。
 
@@ -27,7 +27,7 @@ Wendougee Scale BLE 协议定义了主机应用与受支持机型上的 Wendouge
 | 字段 | 值 |
 |---|---|
 | 文档标识 | WENDOUGEE-SCALE-BLE |
-| 规范版本 | 2.1.0 |
+| 规范版本 | 2.2.0 |
 | 状态 | 已发布 |
 | 发布日期 | 2026-12-16 |
 | 适用机型 | DATA-S、LITA、SIGMA |
@@ -48,11 +48,19 @@ Wendougee 官方 APP 版本须为 3.3.0 或更高版本。
 
 ### APP 下载
 
-Wendougee APP 官方下载地址：<https://app.wendougee.com/>
+#### 应用市场最新版本
 
-<a href="https://app.wendougee.com/"><img src="./assets/app-download-qr.png" alt="Wendougee APP 下载页面二维码" width="220"></a>
+从官方页面下载 Wendougee APP 最新版本：<https://app.wendougee.com/>。
 
-使用手机扫描二维码即可打开下载页面。最低支持版本为 3.3.0+。
+<a href="https://app.wendougee.com/"><img src="./assets/app-download-qr.png" alt="Wendougee APP 应用市场最新版本下载二维码" width="220"></a>
+
+#### 日常 BETA 版本
+
+也可下载日常 BETA 版本 APP：<https://dqr.cn/oeSKLn/qyAKX7B>。
+
+<a href="https://dqr.cn/oeSKLn/qyAKX7B"><img src="./assets/app-download-beta-qr.png" alt="Wendougee APP 日常 BETA 版本下载二维码" width="220"></a>
+
+使用手机扫描任一二维码即可打开对应的下载页面。日常 BETA 版本更新可能更频繁，稳定性可能低于应用市场最新版本。最低支持版本为 3.3.0+。
 
 ### GATT 接口速览
 

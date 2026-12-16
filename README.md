@@ -8,7 +8,7 @@ Official open protocol documentation for Wendougee products. This repository is 
 
 | Protocol | Supported models | Transport | Version | Status | Specification |
 |---|---|---|---|---|---|
-| Wendougee Scale BLE Protocol | DATA-S, LITA, SIGMA | Bluetooth Low Energy (GATT) | 2.1.0 | Published | [English (reference)](./wendougee-scale.md) · [简体中文](./wendougee-scale.zh-CN.md) |
+| Wendougee Scale BLE Protocol | DATA-S, LITA, SIGMA | Bluetooth Low Energy (GATT) | 2.2.0 | Published | [English (reference)](./wendougee-scale.md) · [简体中文](./wendougee-scale.zh-CN.md) |
 
 This table is the authoritative index of protocols published in this repository. Each protocol has its own versioned specification. Future protocols will be added here as separate documents.
 
@@ -27,7 +27,7 @@ The Wendougee Scale BLE Protocol defines the Bluetooth Low Energy GATT interface
 | Field | Value |
 |---|---|
 | Document identifier | WENDOUGEE-SCALE-BLE |
-| Specification version | 2.1.0 |
+| Specification version | 2.2.0 |
 | Status | Published |
 | Publication date | 2026-12-16 |
 | Supported models | DATA-S, LITA, SIGMA |
@@ -46,13 +46,21 @@ The official Wendougee app must be version 3.3.0 or later.
 
 **SIGMA beta access.** Contact an administrator and provide the device number to have the SIGMA open scale protocol enabled on the backend.
 
-### App download
+### App downloads
 
-Download the Wendougee app from the official page: <https://app.wendougee.com/>.
+#### Latest app-store release
 
-<a href="https://app.wendougee.com/"><img src="./assets/app-download-qr.png" alt="QR code for the Wendougee app download page" width="220"></a>
+Download the latest Wendougee app release from the official page: <https://app.wendougee.com/>.
 
-Scan the QR code with a mobile device to open the download page. The minimum supported app version is 3.3.0+.
+<a href="https://app.wendougee.com/"><img src="./assets/app-download-qr.png" alt="QR code for the latest Wendougee app release" width="220"></a>
+
+#### Daily BETA app build
+
+A daily BETA build of the app is also available: <https://dqr.cn/oeSKLn/qyAKX7B>.
+
+<a href="https://dqr.cn/oeSKLn/qyAKX7B"><img src="./assets/app-download-beta-qr.png" alt="QR code for the Wendougee daily BETA app build" width="220"></a>
+
+Scan either QR code with a mobile device to open the corresponding download page. The daily BETA build may be updated more frequently and may be less stable than the latest app-store release. The minimum supported app version is 3.3.0+.
 
 ### GATT interface at a glance
 

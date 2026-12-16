@@ -7,10 +7,10 @@
 | Field | Value |
 |---|---|
 | Document identifier | WENDOUGEE-SCALE-BLE |
-| Specification version | 2.1.0 |
+| Specification version | 2.2.0 |
 | Status | Published |
 | Publication date | 2026-12-16 |
-| Supersedes | Version 2.0.0 (2026-12-16) |
+| Supersedes | Version 2.1.0 (2026-12-16) |
 | Supported models | DATA-S, LITA, SIGMA |
 | Minimum app version | 3.3.0+ |
 | License | MIT |
@@ -70,7 +70,7 @@ Copyright © 2026 Wendougee. This specification is licensed under the MIT Licens
 
 This is an open protocol published by Wendougee. It is currently supported on the following machine models. The listed firmware versions are required for this protocol revision.
 
-The official Wendougee app MUST be version 3.3.0 or later. It is available from the official download page: <https://app.wendougee.com/>.
+The official Wendougee app MUST be version 3.3.0 or later. In addition to the latest release available in the app stores, a daily BETA app build is available for download.
 
 | Model | Host firmware version | Bluetooth firmware version | Notes |
 |---|---|---|---|
@@ -80,7 +80,15 @@ The official Wendougee app MUST be version 3.3.0 or later. It is available from 
 
 **SIGMA beta access.** Contact an administrator and provide the device number to have the SIGMA open scale protocol enabled on the backend.
 
-<a href="https://app.wendougee.com/"><img src="./assets/app-download-qr.png" alt="QR code for the Wendougee app download page" width="180"></a>
+**Latest app-store release.** <https://app.wendougee.com/>
+
+<a href="https://app.wendougee.com/"><img src="./assets/app-download-qr.png" alt="QR code for the latest Wendougee app release" width="180"></a>
+
+**Daily BETA app build.** <https://dqr.cn/oeSKLn/qyAKX7B>
+
+<a href="https://dqr.cn/oeSKLn/qyAKX7B"><img src="./assets/app-download-beta-qr.png" alt="QR code for the Wendougee daily BETA app build" width="180"></a>
+
+The daily BETA build may be updated more frequently and may be less stable than the latest app-store release.
 
 ## 2. Bluetooth Low Energy interface
 
@@ -449,6 +457,7 @@ The frames in this appendix are informative examples for verification. They do n
 | 1.3.1 | 2026-12-16 | Clarified that the app version requirement applies to the official Wendougee app; added the official app download link and QR code. The wire format and command semantics are unchanged from 1.3.0. |
 | 2.0.0 | 2026-12-16 | Changed the advertising name convention to `<product identifier prefix>_<unique identifier>` and required a unique name for each device. Added the official Discord community and product identifier prefix registration process. The frame format and command semantics are unchanged from 1.3.1. |
 | 2.1.0 | 2026-12-16 | Marked SIGMA open scale protocol support as beta and documented that an administrator can enable it on the backend after the device number is provided. The frame format and command semantics are unchanged from 2.0.0. |
+| 2.2.0 | 2026-12-16 | Documented the daily BETA app build alongside the latest app-store release and added its download link and QR code. The wire format and command semantics are unchanged from 2.1.0. |
 
 ## Appendix C. Compatibility notes
 
